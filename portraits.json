@@ -1,0 +1,1002 @@
+{
+  "001": {
+    "name": "Garfry",
+    "type": "WATER",
+    "path": "portraits/001-garfry.png"
+  },
+  "002": {
+    "name": "Rapidgar",
+    "type": "WATER",
+    "path": "portraits/002-rapidgar.png"
+  },
+  "003": {
+    "name": "Garrent",
+    "type": "WATER/STEEL",
+    "path": "portraits/003-garrent.png"
+  },
+  "004": {
+    "name": "Bramblebuck",
+    "type": "GRASS",
+    "path": "portraits/004-bramblebuck.png"
+  },
+  "005": {
+    "name": "Thicketine",
+    "type": "GRASS",
+    "path": "portraits/005-thicketine.png"
+  },
+  "006": {
+    "name": "Cloverhart",
+    "type": "GRASS/FAIRY",
+    "path": "portraits/006-cloverhart.png"
+  },
+  "007": {
+    "name": "Cindillo",
+    "type": "FIRE",
+    "path": "portraits/007-cindillo.png"
+  },
+  "008": {
+    "name": "Emberillo",
+    "type": "FIRE",
+    "path": "portraits/008-emberillo.png"
+  },
+  "009": {
+    "name": "Kilnadillo",
+    "type": "FIRE/DRAGON",
+    "path": "portraits/009-kilnadillo.png"
+  },
+  "010": {
+    "name": "Pouchum",
+    "type": "NORMAL",
+    "path": "portraits/010-pouchum.png"
+  },
+  "011": {
+    "name": "Duskpouch",
+    "type": "NORMAL/GHOST",
+    "path": "portraits/011-duskpouch.png"
+  },
+  "012": {
+    "name": "Hushposs",
+    "type": "NORMAL/GHOST",
+    "path": "portraits/012-hushposs.png"
+  },
+  "013": {
+    "name": "Mocklet",
+    "type": "FLYING",
+    "path": "portraits/013-mocklet.png"
+  },
+  "014": {
+    "name": "Mockecho",
+    "type": "FLYING/PSYCHIC",
+    "path": "portraits/014-mockecho.png"
+  },
+  "015": {
+    "name": "Mockadence",
+    "type": "FLYING/PSYCHIC",
+    "path": "portraits/015-mockadence.png"
+  },
+  "016": {
+    "name": "Blinkbug",
+    "type": "BUG/ELECTRIC",
+    "path": "portraits/016-blinkbug.png"
+  },
+  "017": {
+    "name": "Voltpod",
+    "type": "BUG/ELECTRIC",
+    "path": "portraits/017-voltpod.png"
+  },
+  "018": {
+    "name": "Lanternvolt",
+    "type": "BUG/ELECTRIC",
+    "path": "portraits/018-lanternvolt.png"
+  },
+  "019": {
+    "name": "Wurmple",
+    "type": "BUG",
+    "path": "portraits/019-wurmple.png"
+  },
+  "020": {
+    "name": "Silcoon",
+    "type": "BUG",
+    "path": "portraits/020-silcoon.png"
+  },
+  "021": {
+    "name": "Beautifly",
+    "type": "BUG/FLYING",
+    "path": "portraits/021-beautifly.png"
+  },
+  "022": {
+    "name": "Cascoon",
+    "type": "BUG",
+    "path": "portraits/022-cascoon.png"
+  },
+  "023": {
+    "name": "Dustox",
+    "type": "BUG/POISON",
+    "path": "portraits/023-dustox.png"
+  },
+  "024": {
+    "name": "Lotad",
+    "type": "WATER/GRASS",
+    "path": "portraits/024-lotad.png"
+  },
+  "025": {
+    "name": "Lombre",
+    "type": "WATER/GRASS",
+    "path": "portraits/025-lombre.png"
+  },
+  "026": {
+    "name": "Ludicolo",
+    "type": "WATER/GRASS",
+    "path": "portraits/026-ludicolo.png"
+  },
+  "027": {
+    "name": "Siltuppy",
+    "type": "WATER",
+    "path": "portraits/027-siltuppy.png"
+  },
+  "028": {
+    "name": "Siltusk",
+    "type": "WATER",
+    "path": "portraits/028-siltusk.png"
+  },
+  "029": {
+    "name": "Dredgemaw",
+    "type": "WATER/GROUND",
+    "path": "portraits/029-dredgemaw.png"
+  },
+  "030": {
+    "name": "Siltveil",
+    "type": "WATER",
+    "path": "portraits/030-siltveil.png"
+  },
+  "031": {
+    "name": "Frillfort",
+    "type": "WATER/GROUND",
+    "path": "portraits/031-frillfort.png"
+  },
+  "032": {
+    "name": "Meridian Croagunk",
+    "type": "POISON/WATER",
+    "path": "portraits/032-meridian-croagunk.png"
+  },
+  "033": {
+    "name": "Meridian Toxicroak",
+    "type": "POISON/WATER",
+    "path": "portraits/033-meridian-toxicroak.png"
+  },
+  "034": {
+    "name": "Barchew",
+    "type": "NORMAL",
+    "path": "portraits/034-barchew.png"
+  },
+  "035": {
+    "name": "Leveetail",
+    "type": "NORMAL/GRASS",
+    "path": "portraits/035-leveetail.png"
+  },
+  "036": {
+    "name": "Shroomish",
+    "type": "GRASS",
+    "path": "portraits/036-shroomish.png"
+  },
+  "037": {
+    "name": "Breloom",
+    "type": "GRASS/FIGHTING",
+    "path": "portraits/037-breloom.png"
+  },
+  "038": {
+    "name": "Zigzagoon",
+    "type": "NORMAL",
+    "path": "portraits/038-zigzagoon.png"
+  },
+  "039": {
+    "name": "Linoone",
+    "type": "NORMAL",
+    "path": "portraits/039-linoone.png"
+  },
+  "040": {
+    "name": "Timburr",
+    "type": "FIGHTING",
+    "path": "portraits/040-timburr.png"
+  },
+  "041": {
+    "name": "Gurdurr",
+    "type": "FIGHTING",
+    "path": "portraits/041-gurdurr.png"
+  },
+  "042": {
+    "name": "Conkeldurr",
+    "type": "FIGHTING",
+    "path": "portraits/042-conkeldurr.png"
+  },
+  "043": {
+    "name": "Roggenrola",
+    "type": "ROCK",
+    "path": "portraits/043-roggenrola.png"
+  },
+  "044": {
+    "name": "Boldore",
+    "type": "ROCK",
+    "path": "portraits/044-boldore.png"
+  },
+  "045": {
+    "name": "Gigalith",
+    "type": "ROCK",
+    "path": "portraits/045-gigalith.png"
+  },
+  "046": {
+    "name": "Pebblipede",
+    "type": "BUG",
+    "path": "portraits/046-pebblipede.png"
+  },
+  "047": {
+    "name": "Shalecoil",
+    "type": "BUG/ROCK",
+    "path": "portraits/047-shalecoil.png"
+  },
+  "048": {
+    "name": "Whismur",
+    "type": "NORMAL",
+    "path": "portraits/048-whismur.png"
+  },
+  "049": {
+    "name": "Loudred",
+    "type": "NORMAL",
+    "path": "portraits/049-loudred.png"
+  },
+  "050": {
+    "name": "Exploud",
+    "type": "NORMAL",
+    "path": "portraits/050-exploud.png"
+  },
+  "051": {
+    "name": "Glisprig",
+    "type": "NORMAL/FLYING",
+    "path": "portraits/051-glisprig.png"
+  },
+  "052": {
+    "name": "Nightglide",
+    "type": "DARK/FLYING",
+    "path": "portraits/052-nightglide.png"
+  },
+  "053": {
+    "name": "Meridian Noibat",
+    "type": "ROCK/DRAGON",
+    "path": "portraits/053-meridian-noibat.png"
+  },
+  "054": {
+    "name": "Meridian Noivern",
+    "type": "ROCK/DRAGON",
+    "path": "portraits/054-meridian-noivern.png"
+  },
+  "055": {
+    "name": "Teddiursa",
+    "type": "NORMAL",
+    "path": "portraits/055-teddiursa.png"
+  },
+  "056": {
+    "name": "Ursaring",
+    "type": "NORMAL",
+    "path": "portraits/056-ursaring.png"
+  },
+  "057": {
+    "name": "Ursaluna",
+    "type": "GROUND/NORMAL",
+    "path": "portraits/057-ursaluna.png"
+  },
+  "058": {
+    "name": "Cindernail",
+    "type": "STEEL",
+    "path": "portraits/058-cindernail.png"
+  },
+  "059": {
+    "name": "Clanktie",
+    "type": "STEEL",
+    "path": "portraits/059-clanktie.png"
+  },
+  "060": {
+    "name": "Railwraith",
+    "type": "STEEL/GHOST",
+    "path": "portraits/060-railwraith.png"
+  },
+  "061": {
+    "name": "Rifflet",
+    "type": "WATER",
+    "path": "portraits/061-rifflet.png"
+  },
+  "062": {
+    "name": "Torrentter",
+    "type": "WATER/FIGHTING",
+    "path": "portraits/062-torrentter.png"
+  },
+  "063": {
+    "name": "Geodude",
+    "type": "ROCK/GROUND",
+    "path": "portraits/063-geodude.png"
+  },
+  "064": {
+    "name": "Graveler",
+    "type": "ROCK/GROUND",
+    "path": "portraits/064-graveler.png"
+  },
+  "065": {
+    "name": "Golem",
+    "type": "ROCK/GROUND",
+    "path": "portraits/065-golem.png"
+  },
+  "066": {
+    "name": "Fernlet",
+    "type": "GRASS",
+    "path": "portraits/066-fernlet.png"
+  },
+  "067": {
+    "name": "Fiddlefern",
+    "type": "GRASS",
+    "path": "portraits/067-fiddlefern.png"
+  },
+  "068": {
+    "name": "Fernwarden",
+    "type": "GRASS/ROCK",
+    "path": "portraits/068-fernwarden.png"
+  },
+  "069": {
+    "name": "Zubat",
+    "type": "POISON/FLYING",
+    "path": "portraits/069-zubat.png"
+  },
+  "070": {
+    "name": "Golbat",
+    "type": "POISON/FLYING",
+    "path": "portraits/070-golbat.png"
+  },
+  "071": {
+    "name": "Crobat",
+    "type": "POISON/FLYING",
+    "path": "portraits/071-crobat.png"
+  },
+  "072": {
+    "name": "Meridian Slugma",
+    "type": "FIRE/DARK",
+    "path": "portraits/072-meridian-slugma.png"
+  },
+  "073": {
+    "name": "Meridian Magcargo",
+    "type": "FIRE/DARK",
+    "path": "portraits/073-meridian-magcargo.png"
+  },
+  "074": {
+    "name": "Cottonee",
+    "type": "GRASS/FAIRY",
+    "path": "portraits/074-cottonee.png"
+  },
+  "075": {
+    "name": "Whimsicott",
+    "type": "GRASS/FAIRY",
+    "path": "portraits/075-whimsicott.png"
+  },
+  "076": {
+    "name": "Absol",
+    "type": "DARK",
+    "path": "portraits/076-absol.png"
+  },
+  "077": {
+    "name": "Mistkid",
+    "type": "ROCK",
+    "path": "portraits/077-mistkid.png"
+  },
+  "078": {
+    "name": "Craghorn",
+    "type": "ROCK/FAIRY",
+    "path": "portraits/078-craghorn.png"
+  },
+  "079": {
+    "name": "Hootwhorl",
+    "type": "FLYING",
+    "path": "portraits/079-hootwhorl.png"
+  },
+  "080": {
+    "name": "Hollerowl",
+    "type": "FLYING/GHOST",
+    "path": "portraits/080-hollerowl.png"
+  },
+  "081": {
+    "name": "Reedip",
+    "type": "FLYING",
+    "path": "portraits/081-reedip.png"
+  },
+  "082": {
+    "name": "Boomreed",
+    "type": "FLYING",
+    "path": "portraits/082-boomreed.png"
+  },
+  "083": {
+    "name": "Marshroar",
+    "type": "FLYING/WATER",
+    "path": "portraits/083-marshroar.png"
+  },
+  "084": {
+    "name": "Psyduck",
+    "type": "WATER",
+    "path": "portraits/084-psyduck.png"
+  },
+  "085": {
+    "name": "Golduck",
+    "type": "WATER",
+    "path": "portraits/085-golduck.png"
+  },
+  "086": {
+    "name": "Dhelmise",
+    "type": "GHOST/GRASS",
+    "path": "portraits/086-dhelmise.png"
+  },
+  "087": {
+    "name": "Chipstone",
+    "type": "ROCK",
+    "path": "portraits/087-chipstone.png"
+  },
+  "088": {
+    "name": "Agatide",
+    "type": "ROCK/WATER",
+    "path": "portraits/088-agatide.png"
+  },
+  "089": {
+    "name": "Magnemite",
+    "type": "ELECTRIC/STEEL",
+    "path": "portraits/089-magnemite.png"
+  },
+  "090": {
+    "name": "Magneton",
+    "type": "ELECTRIC/STEEL",
+    "path": "portraits/090-magneton.png"
+  },
+  "091": {
+    "name": "Magnezone",
+    "type": "ELECTRIC/STEEL",
+    "path": "portraits/091-magnezone.png"
+  },
+  "092": {
+    "name": "Meridian Wingull",
+    "type": "FLYING/STEEL",
+    "path": "portraits/092-meridian-wingull.png"
+  },
+  "093": {
+    "name": "Meridian Pelipper",
+    "type": "FLYING/STEEL",
+    "path": "portraits/093-meridian-pelipper.png"
+  },
+  "094": {
+    "name": "Clinklaw",
+    "type": "WATER",
+    "path": "portraits/094-clinklaw.png"
+  },
+  "095": {
+    "name": "Rivetclaw",
+    "type": "WATER/STEEL",
+    "path": "portraits/095-rivetclaw.png"
+  },
+  "096": {
+    "name": "Shellos",
+    "type": "WATER",
+    "path": "portraits/096-shellos.png"
+  },
+  "097": {
+    "name": "Gastrodon",
+    "type": "WATER/GROUND",
+    "path": "portraits/097-gastrodon.png"
+  },
+  "098": {
+    "name": "Lampreyne",
+    "type": "WATER",
+    "path": "portraits/098-lampreyne.png"
+  },
+  "099": {
+    "name": "Currentcoil",
+    "type": "WATER/ELECTRIC",
+    "path": "portraits/099-currentcoil.png"
+  },
+  "100": {
+    "name": "Lapras",
+    "type": "WATER/ICE",
+    "path": "portraits/100-lapras.png"
+  },
+  "101": {
+    "name": "Burrowip",
+    "type": "GROUND",
+    "path": "portraits/101-burrowip.png"
+  },
+  "102": {
+    "name": "Chirridge",
+    "type": "GROUND",
+    "path": "portraits/102-chirridge.png"
+  },
+  "103": {
+    "name": "Watchmound",
+    "type": "GROUND/PSYCHIC",
+    "path": "portraits/103-watchmound.png"
+  },
+  "104": {
+    "name": "Mudbray",
+    "type": "GROUND",
+    "path": "portraits/104-mudbray.png"
+  },
+  "105": {
+    "name": "Mudsdale",
+    "type": "GROUND",
+    "path": "portraits/105-mudsdale.png"
+  },
+  "106": {
+    "name": "Meridian Mareep",
+    "type": "ELECTRIC/GROUND",
+    "path": "portraits/106-meridian-mareep.png"
+  },
+  "107": {
+    "name": "Meridian Flaaffy",
+    "type": "ELECTRIC/GROUND",
+    "path": "portraits/107-meridian-flaaffy.png"
+  },
+  "108": {
+    "name": "Meridian Ampharos",
+    "type": "ELECTRIC/GROUND",
+    "path": "portraits/108-meridian-ampharos.png"
+  },
+  "109": {
+    "name": "Foalhorn",
+    "type": "NORMAL",
+    "path": "portraits/109-foalhorn.png"
+  },
+  "110": {
+    "name": "Thunderlope",
+    "type": "NORMAL/ELECTRIC",
+    "path": "portraits/110-thunderlope.png"
+  },
+  "111": {
+    "name": "Hoppip",
+    "type": "GRASS/FLYING",
+    "path": "portraits/111-hoppip.png"
+  },
+  "112": {
+    "name": "Skiploom",
+    "type": "GRASS/FLYING",
+    "path": "portraits/112-skiploom.png"
+  },
+  "113": {
+    "name": "Jumpluff",
+    "type": "GRASS/FLYING",
+    "path": "portraits/113-jumpluff.png"
+  },
+  "114": {
+    "name": "Fluffalo",
+    "type": "NORMAL",
+    "path": "portraits/114-fluffalo.png"
+  },
+  "115": {
+    "name": "Bisonbank",
+    "type": "NORMAL/GROUND",
+    "path": "portraits/115-bisonbank.png"
+  },
+  "116": {
+    "name": "Voltorb",
+    "type": "ELECTRIC",
+    "path": "portraits/116-voltorb.png"
+  },
+  "117": {
+    "name": "Electrode",
+    "type": "ELECTRIC",
+    "path": "portraits/117-electrode.png"
+  },
+  "118": {
+    "name": "Tumblebud",
+    "type": "GRASS",
+    "path": "portraits/118-tumblebud.png"
+  },
+  "119": {
+    "name": "Brambleroll",
+    "type": "GRASS/GROUND",
+    "path": "portraits/119-brambleroll.png"
+  },
+  "120": {
+    "name": "Bouffalant",
+    "type": "NORMAL",
+    "path": "portraits/120-bouffalant.png"
+  },
+  "121": {
+    "name": "Whistlepip",
+    "type": "NORMAL",
+    "path": "portraits/121-whistlepip.png"
+  },
+  "122": {
+    "name": "Talusqueak",
+    "type": "NORMAL/ROCK",
+    "path": "portraits/122-talusqueak.png"
+  },
+  "123": {
+    "name": "Aron",
+    "type": "STEEL/ROCK",
+    "path": "portraits/123-aron.png"
+  },
+  "124": {
+    "name": "Lairon",
+    "type": "STEEL/ROCK",
+    "path": "portraits/124-lairon.png"
+  },
+  "125": {
+    "name": "Aggron",
+    "type": "STEEL/ROCK",
+    "path": "portraits/125-aggron.png"
+  },
+  "126": {
+    "name": "Stantler",
+    "type": "NORMAL",
+    "path": "portraits/126-stantler.png"
+  },
+  "127": {
+    "name": "Wyrdeer",
+    "type": "NORMAL/PSYCHIC",
+    "path": "portraits/127-wyrdeer.png"
+  },
+  "128": {
+    "name": "Puffram",
+    "type": "ICE",
+    "path": "portraits/128-puffram.png"
+  },
+  "129": {
+    "name": "Ridgeram",
+    "type": "ICE",
+    "path": "portraits/129-ridgeram.png"
+  },
+  "130": {
+    "name": "Hornival",
+    "type": "ICE/FIGHTING",
+    "path": "portraits/130-hornival.png"
+  },
+  "131": {
+    "name": "Meridian Rufflet",
+    "type": "ICE/FLYING",
+    "path": "portraits/131-meridian-rufflet.png"
+  },
+  "132": {
+    "name": "Meridian Braviary",
+    "type": "ICE/FLYING",
+    "path": "portraits/132-meridian-braviary.png"
+  },
+  "133": {
+    "name": "Swinub",
+    "type": "ICE/GROUND",
+    "path": "portraits/133-swinub.png"
+  },
+  "134": {
+    "name": "Piloswine",
+    "type": "ICE/GROUND",
+    "path": "portraits/134-piloswine.png"
+  },
+  "135": {
+    "name": "Mamoswine",
+    "type": "ICE/GROUND",
+    "path": "portraits/135-mamoswine.png"
+  },
+  "136": {
+    "name": "Snover",
+    "type": "GRASS/ICE",
+    "path": "portraits/136-snover.png"
+  },
+  "137": {
+    "name": "Abomasnow",
+    "type": "GRASS/ICE",
+    "path": "portraits/137-abomasnow.png"
+  },
+  "138": {
+    "name": "Snorunt",
+    "type": "ICE",
+    "path": "portraits/138-snorunt.png"
+  },
+  "139": {
+    "name": "Glalie",
+    "type": "ICE",
+    "path": "portraits/139-glalie.png"
+  },
+  "140": {
+    "name": "Froslass",
+    "type": "ICE/GHOST",
+    "path": "portraits/140-froslass.png"
+  },
+  "141": {
+    "name": "Beadit",
+    "type": "POISON",
+    "path": "portraits/141-beadit.png"
+  },
+  "142": {
+    "name": "Gilavenom",
+    "type": "POISON/FIRE",
+    "path": "portraits/142-gilavenom.png"
+  },
+  "143": {
+    "name": "Trapinch",
+    "type": "GROUND",
+    "path": "portraits/143-trapinch.png"
+  },
+  "144": {
+    "name": "Vibrava",
+    "type": "GROUND/DRAGON",
+    "path": "portraits/144-vibrava.png"
+  },
+  "145": {
+    "name": "Flygon",
+    "type": "GROUND/DRAGON",
+    "path": "portraits/145-flygon.png"
+  },
+  "146": {
+    "name": "Cacnea",
+    "type": "GRASS",
+    "path": "portraits/146-cacnea.png"
+  },
+  "147": {
+    "name": "Cacturne",
+    "type": "GRASS/DARK",
+    "path": "portraits/147-cacturne.png"
+  },
+  "148": {
+    "name": "Meridian Klink",
+    "type": "STEEL/GROUND",
+    "path": "portraits/148-meridian-klink.png"
+  },
+  "149": {
+    "name": "Meridian Klang",
+    "type": "STEEL/GROUND",
+    "path": "portraits/149-meridian-klang.png"
+  },
+  "150": {
+    "name": "Meridian Klinklang",
+    "type": "STEEL/GROUND",
+    "path": "portraits/150-meridian-klinklang.png"
+  },
+  "151": {
+    "name": "Helioptile",
+    "type": "ELECTRIC/NORMAL",
+    "path": "portraits/151-helioptile.png"
+  },
+  "152": {
+    "name": "Heliolisk",
+    "type": "ELECTRIC/NORMAL",
+    "path": "portraits/152-heliolisk.png"
+  },
+  "153": {
+    "name": "Chipchuck",
+    "type": "ROCK",
+    "path": "portraits/153-chipchuck.png"
+  },
+  "154": {
+    "name": "Slabchuck",
+    "type": "ROCK",
+    "path": "portraits/154-slabchuck.png"
+  },
+  "155": {
+    "name": "Mesadon",
+    "type": "ROCK/GROUND",
+    "path": "portraits/155-mesadon.png"
+  },
+  "156": {
+    "name": "Maractus",
+    "type": "GRASS",
+    "path": "portraits/156-maractus.png"
+  },
+  "157": {
+    "name": "Sandshrew",
+    "type": "GROUND",
+    "path": "portraits/157-sandshrew.png"
+  },
+  "158": {
+    "name": "Sandslash",
+    "type": "GROUND",
+    "path": "portraits/158-sandslash.png"
+  },
+  "159": {
+    "name": "Numel",
+    "type": "FIRE/GROUND",
+    "path": "portraits/159-numel.png"
+  },
+  "160": {
+    "name": "Camerupt",
+    "type": "FIRE/GROUND",
+    "path": "portraits/160-camerupt.png"
+  },
+  "161": {
+    "name": "Phantump",
+    "type": "GHOST/GRASS",
+    "path": "portraits/161-phantump.png"
+  },
+  "162": {
+    "name": "Trevenant",
+    "type": "GHOST/GRASS",
+    "path": "portraits/162-trevenant.png"
+  },
+  "163": {
+    "name": "Conekit",
+    "type": "GRASS",
+    "path": "portraits/163-conekit.png"
+  },
+  "164": {
+    "name": "Canopounce",
+    "type": "GRASS",
+    "path": "portraits/164-canopounce.png"
+  },
+  "165": {
+    "name": "Crownmarten",
+    "type": "GRASS/DARK",
+    "path": "portraits/165-crownmarten.png"
+  },
+  "166": {
+    "name": "Krabby",
+    "type": "WATER",
+    "path": "portraits/166-krabby.png"
+  },
+  "167": {
+    "name": "Kingler",
+    "type": "WATER",
+    "path": "portraits/167-kingler.png"
+  },
+  "168": {
+    "name": "Staryu",
+    "type": "WATER",
+    "path": "portraits/168-staryu.png"
+  },
+  "169": {
+    "name": "Starmie",
+    "type": "WATER/PSYCHIC",
+    "path": "portraits/169-starmie.png"
+  },
+  "170": {
+    "name": "Meridian Skrelp",
+    "type": "GRASS/DRAGON",
+    "path": "portraits/170-meridian-skrelp.png"
+  },
+  "171": {
+    "name": "Meridian Dragalge",
+    "type": "GRASS/DRAGON",
+    "path": "portraits/171-meridian-dragalge.png"
+  },
+  "172": {
+    "name": "Driftpup",
+    "type": "WATER",
+    "path": "portraits/172-driftpup.png"
+  },
+  "173": {
+    "name": "Breakerseal",
+    "type": "WATER/ROCK",
+    "path": "portraits/173-breakerseal.png"
+  },
+  "174": {
+    "name": "Chinchou",
+    "type": "WATER/ELECTRIC",
+    "path": "portraits/174-chinchou.png"
+  },
+  "175": {
+    "name": "Lanturn",
+    "type": "WATER/ELECTRIC",
+    "path": "portraits/175-lanturn.png"
+  },
+  "176": {
+    "name": "Wailmer",
+    "type": "WATER",
+    "path": "portraits/176-wailmer.png"
+  },
+  "177": {
+    "name": "Wailord",
+    "type": "WATER",
+    "path": "portraits/177-wailord.png"
+  },
+  "178": {
+    "name": "Spheal",
+    "type": "ICE/WATER",
+    "path": "portraits/178-spheal.png"
+  },
+  "179": {
+    "name": "Sealeo",
+    "type": "ICE/WATER",
+    "path": "portraits/179-sealeo.png"
+  },
+  "180": {
+    "name": "Walrein",
+    "type": "ICE/WATER",
+    "path": "portraits/180-walrein.png"
+  },
+  "181": {
+    "name": "Trilobit",
+    "type": "ROCK/WATER",
+    "path": "portraits/181-trilobit.png"
+  },
+  "182": {
+    "name": "Bastilobe",
+    "type": "ROCK/WATER",
+    "path": "portraits/182-bastilobe.png"
+  },
+  "183": {
+    "name": "Saberkit",
+    "type": "ROCK",
+    "path": "portraits/183-saberkit.png"
+  },
+  "184": {
+    "name": "Prowlacier",
+    "type": "ROCK/ICE",
+    "path": "portraits/184-prowlacier.png"
+  },
+  "185": {
+    "name": "Mistnewt",
+    "type": "WATER",
+    "path": "portraits/185-mistnewt.png"
+  },
+  "186": {
+    "name": "Gloamander",
+    "type": "WATER/GHOST",
+    "path": "portraits/186-gloamander.png"
+  },
+  "187": {
+    "name": "Veilisk",
+    "type": "WATER/GHOST",
+    "path": "portraits/187-veilisk.png"
+  },
+  "188": {
+    "name": "Burrbit",
+    "type": "GRASS",
+    "path": "portraits/188-burrbit.png"
+  },
+  "189": {
+    "name": "Quillgrove",
+    "type": "GRASS/STEEL",
+    "path": "portraits/189-quillgrove.png"
+  },
+  "190": {
+    "name": "Pumip",
+    "type": "FIRE",
+    "path": "portraits/190-pumip.png"
+  },
+  "191": {
+    "name": "Caldelion",
+    "type": "FIRE/ROCK",
+    "path": "portraits/191-caldelion.png"
+  },
+  "192": {
+    "name": "Drakliff",
+    "type": "DRAGON",
+    "path": "portraits/192-drakliff.png"
+  },
+  "193": {
+    "name": "Galeclast",
+    "type": "DRAGON/FLYING",
+    "path": "portraits/193-galeclast.png"
+  },
+  "194": {
+    "name": "Tempestrake",
+    "type": "DRAGON/FLYING",
+    "path": "portraits/194-tempestrake.png"
+  },
+  "195": {
+    "name": "Rimehorn",
+    "type": "ICE/ROCK",
+    "path": "portraits/195-rimehorn.png"
+  },
+  "196": {
+    "name": "Meanderra",
+    "type": "WATER/GROUND",
+    "path": "portraits/196-meanderra.png"
+  },
+  "197": {
+    "name": "Brineveil",
+    "type": "WATER/FAIRY",
+    "path": "portraits/197-brineveil.png"
+  },
+  "198": {
+    "name": "Aurelume",
+    "type": "FIRE/FAIRY",
+    "path": "portraits/198-aurelume.png"
+  },
+  "199": {
+    "name": "Noctundra",
+    "type": "ICE/PSYCHIC",
+    "path": "portraits/199-noctundra.png"
+  },
+  "200": {
+    "name": "Concordrake",
+    "type": "DRAGON/STEEL",
+    "path": "portraits/200-concordrake.png"
+  }
+}
